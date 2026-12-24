@@ -1,0 +1,6 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home1/icaia9aq/public_html/
+    - /bin/mkdir -p "$DEPLOYPATH/2027"
+    - /bin/cp -R 2027/. "$DEPLOYPATH/2027/"

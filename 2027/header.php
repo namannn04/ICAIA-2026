@@ -6,7 +6,7 @@
   <div class="flex flex-col items-center">
     <img class="w-[150px]" src="./images/icaiaLogo.png" alt="ICAIA Logo">
     <p class="mt-2 text-sm md:text-lg font-semibold text-white tracking-wide">
-      ICAIA 2026
+      ICAIA 2027
     </p>
   </div>
 
@@ -19,15 +19,15 @@
       <div class="flex flex-col items-center">
 
         <p class="mt-2 text-sm md:text-lg font-semibold text-gray-800 tracking-wide mb-2">
-          IEEE Conference ID: 71392 | SCOPUS INDEXED
+          IEEE Conference ID: To be announced | SCOPUS INDEXED
         </p>
 
         <h1 class='z-10 md:tracking-widest tracking-[1px] text-blue-800'>
-          4<sup>th</sup> International Conference on
+          5<sup>th</sup> International Conference on
         </h1>
 
         <h1 class="md:tracking-[2px] tracking-[1px] text-blue-800">
-          Artificial Intelligence and Applications (ICAIA 2026)
+          Artificial Intelligence and its Applications (ICAIA 2027)
 </h1>
 
       </div>
@@ -47,7 +47,7 @@
   <div class='mx-[5%] md:mx-[15%] py-6 my-10 rounded-xl shadow border-2 border-white' style='background-color: rgba(255, 255, 255, 0.6);'>
     <div class='text-center text-2xl font-[700]'>
       <h1 id="header-rotating-text" class='text-[#c00000] text-3xl z-10 tracking-widest font-bold text-border event-date text-2xl sm:text-1xl md:text-2xl lg:text-3xl transition-opacity duration-500'>
-        Conference dates :- 19th-20th November, 2026
+        Conference dates :- 18th-19th November, 2027 (Tentative)
       </h1>
     </div>
   </div>
@@ -61,8 +61,8 @@
     }
 
     var messages = [
-      "Conference dates :- 19th-20th November, 2026",
-      "Last date of submission of papers will not be extended further."
+      "Conference dates :- 18th-19th November, 2027 (Tentative)",
+      "Call for papers opens: 1st February, 2027"
     ];
 
     var currentIndex = 0;

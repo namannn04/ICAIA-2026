@@ -13,7 +13,7 @@
       <div class="space-y-5 text-sm sm:text-base md:text-lg leading-7 sm:leading-8 text-left">
         <p>
           Manuscripts, referred as submissions/articles/papers, are substantial pieces of academic writing.
-          Manuscripts for ICAIA-2026 will <strong>ONLY</strong> be accepted in electronic format through
+          Manuscripts for ICAIA-2027 will <strong>ONLY</strong> be accepted in electronic format through
           the Microsoft CMT online submission system.
         </p>
         <p>
@@ -48,12 +48,12 @@
             </p>
             <div class="mt-2">
               <a
-                href="https://cmt3.research.microsoft.com/ICAIA2026"
+                href="https://cmt3.research.microsoft.com/ICAIA2027"
                 class="inline-block max-w-full underline font-bold text-yellow-200 hover:text-yellow-100 transition break-all"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                https://cmt3.research.microsoft.com/ICAIA2026
+                https://cmt3.research.microsoft.com/ICAIA2027
               </a>
             </div>
             <p class="mt-4 text-center text-red-200 font-bold text-base sm:text-lg">
@@ -158,7 +158,7 @@
           during the event may be used in promotional material (including websites and social media).
         </p>
         <p>
-          You also consent to ICAIA 2026 processing your registration data for:
+          You also consent to ICAIA 2027 processing your registration data for:
         </p>
         <ol class="list-decimal pl-5 sm:pl-6 space-y-1">
           <li>Event communication</li>
@@ -168,10 +168,10 @@
         <p>
           Data may be shared with co-organizers as necessary. For data concerns, contact:
           <a
-            href="mailto:icaia_2026@msit.in"
+            href="mailto:icaia_2027@msit.in"
             class="text-blue-900 underline font-semibold hover:text-blue-950 transition break-words"
           >
-            icaia_2026@msit.in
+            icaia_2027@msit.in
           </a>
         </p>
       </div>

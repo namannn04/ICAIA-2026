@@ -69,7 +69,7 @@ https://cdn.jsdelivr.net/npm/tiny-slider@2.9.4/dist/tiny-slider.min.css
 <script src="./scripts/hamburger.js"></script>
 <script src="./scripts/scrollNav.js"></script>
 <script src="./scripts/committees.js"></script>
-<script src="./scripts/committeesDropDown.js"></script>
+<script src="./scripts/committeesDropdown.js"></script>
 <!-- <script src="./scripts/highlight.js"></script> -->
 <script src="./scripts/sponsorship.js"></script>
 

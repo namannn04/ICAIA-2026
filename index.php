@@ -8,7 +8,21 @@
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
   <script src="https://kit.fontawesome.com/4e315737a7.js" crossorigin="anonymous"></script>
   <script src="https://cdn.tailwindcss.com"></script>
-  <title>ICAIA 2027</title>
+  <title>ICAIA 2027 | 5th International Conference on Artificial Intelligence and its Applications (ICAIA 2027)</title>
+  <meta name="description" content="ICAIA 2027 is the 5th International Conference on Artificial Intelligence and its Applications, hosted at Maharaja Surajmal Institute of Technology, New Delhi.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Maharaja Surajmal Institute of Technology">
+  <link rel="canonical" href="https://icaia-msit.in/">
+  <meta property="og:title" content="ICAIA 2027 | 5th International Conference on Artificial Intelligence and its Applications (ICAIA 2027)">
+  <meta property="og:description" content="ICAIA 2027 is the 5th International Conference on Artificial Intelligence and its Applications, hosted at Maharaja Surajmal Institute of Technology, New Delhi.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://icaia-msit.in/">
+  <meta property="og:image" content="https://icaia-msit.in/images/icaiaLogo.png">
+  <meta property="og:site_name" content="ICAIA 2027">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ICAIA 2027 | 5th International Conference on Artificial Intelligence and its Applications (ICAIA 2027)">
+  <meta name="twitter:description" content="ICAIA 2027 is the 5th International Conference on Artificial Intelligence and its Applications, hosted at Maharaja Surajmal Institute of Technology, New Delhi.">
+  <meta name="twitter:image" content="https://icaia-msit.in/images/icaiaLogo.png">
   <link rel="icon" href="./images/icaiaLogo.png" type="image/icon type">
   <link rel="stylesheet" href="style4.css">
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">

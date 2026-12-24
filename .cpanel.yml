@@ -1,0 +1,10 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home1/icaia9aq/public_html/
+    - /bin/cp -f *.php *.html *.css "$DEPLOYPATH"
+    - /bin/mkdir -p "$DEPLOYPATH/scripts" "$DEPLOYPATH/assets" "$DEPLOYPATH/images" "$DEPLOYPATH/2027"
+    - /bin/cp -R scripts/. "$DEPLOYPATH/scripts/"
+    - /bin/cp -R assets/. "$DEPLOYPATH/assets/"
+    - /bin/cp -R images/. "$DEPLOYPATH/images/"
+    - /bin/cp -R 2027/. "$DEPLOYPATH/2027/"

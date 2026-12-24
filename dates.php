@@ -18,28 +18,25 @@
             <div class="w-1/2 text-center">Paper submission</div>
             <div class='w-1 h-auto border-r-2 border-white'></div>
             <div class="text-center w-1/2">
-                <div class="block">10th February, 2025</div>
-                <div class="block"><s>25th January, 2025</s></div>
+                <div class="block">10th September, 2027</div>
             </div>
         </div>
         <div class="flex   text-md md:text-lg md:text-xl py-3 ">
             <div class="w-1/2 text-center">Acceptance notification</div>
             <div class='w-1 h-auto border-r-2 border-[#e9e9e9]'></div>
             <div class="text-center w-1/2">
-                <div class="block">25th February, 2025</div>
-                <div class="block"><s>20th January, 2025</s></div>
+                <div class="block">30th September, 2027</div>
             </div>
-
         </div>
         <div class="flex   text-md md:text-lg md:text-xl py-3 bg-[#e9e9e9]">
             <div class="w-1/2 text-center">Camera Ready Submission and Registration</div>
             <div class='w-1 h-auto border-r-2 border-white'></div>
-            <div class="w-1/2 text-center">28th February, 2025</div>
+            <div class="w-1/2 text-center">20th October, 2027</div>
         </div>
         <div class="flex   text-md md:text-lg md:text-xl py-3">
             <div class="w-1/2 text-center">Conference</div>
             <div class='w-1 h-auto border-r-2 border-[#e9e9e9]'></div>
-            <div class="w-1/2 text-center">26-27th March 2025</div>
+            <div class="w-1/2 text-center">18-19th November 2027 (Tentative)</div>
         </div>
     </div>
 </div>

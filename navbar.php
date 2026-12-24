@@ -102,7 +102,7 @@ nav.nb{background:#42A5F5;width:100%;position:fixed;top:0;left:0;z-index:50;font
 
 <nav class="nb">
   <div class="nb-inner">
-    <a class="nb-logo" href="/">ICAIA 2026</a>
+    <a class="nb-logo" href="/">ICAIA 2027</a>
     <ul class="nb-links">
       <li class="has-drop"><a>About Us <span class="caret">▾</span></a>
         <div class="drop">
@@ -120,16 +120,15 @@ nav.nb{background:#42A5F5;width:100%;position:fixed;top:0;left:0;z-index:50;font
         </div>
       </li>
       <li><a href="#schedule">Schedule</a></li>
-      <li><a href="assets/proceeding_16_nov_updated.pdf" target="_blank" rel="noopener">Proceedings</a></li>
       <li><a href="#registrations">Registrations</a></li>
       <li><a href="#callforpapers">Call for papers</a></li>
       <li><a href="#callforspecialsession">Call for special session</a></li>
       <li><a href="#supporters">Supporters</a></li>
       <li class="has-drop"><a>Previous Conferences <span class="caret">▾</span></a>
         <div class="drop">
-          <a href="2024/index.php">ICAIA 2024</a>
-          <a href="2025/index.php">ICAIA 2025</a>
-          <a href="2020/index.php">ICAIA 2020</a>
+          <a href="../2024/index.php">ICAIA 2024</a>
+          <a href="../2025/index.php">ICAIA 2025</a>
+          <a href="../2020/index.php">ICAIA 2020</a>
         </div>
       </li>
       <li><a href="#contact">Contact Us</a></li>
@@ -152,15 +151,14 @@ nav.nb{background:#42A5F5;width:100%;position:fixed;top:0;left:0;z-index:50;font
     <li class="m-sub"><a href="#plagiarism">Plagiarism policy</a></li>
     <li class="m-sub"><a href="#privacy">Privacy policy</a></li>
     <li><a href="#schedule">Schedule</a></li>
-    <li><a href="assets/proceeding_16_nov_updated.pdf" target="_blank" rel="noopener">Proceedings</a></li>
     <li><a href="#registrations">Registrations</a></li>
     <li><a href="#callforpapers">Call for papers</a></li>
-    <li><a href="#callforpapers">Call for special session</a></li>
+    <li><a href="#callforspecialsession">Call for special session</a></li>
     <li><a href="#supporters">Supporters</a></li>
     <li class="m-section">Previous Conferences</li>
-    <li class="m-sub"><a href="2024/index.php">ICAIA 2024</a></li>
-    <li class="m-sub"><a href="2025/index.php">ICAIA 2025</a></li>
-    <li class="m-sub"><a href="2020/index.php">ICAIA 2020</a></li>
+    <li class="m-sub"><a href="../2024/index.php">ICAIA 2024</a></li>
+    <li class="m-sub"><a href="../2025/index.php">ICAIA 2025</a></li>
+    <li class="m-sub"><a href="../2020/index.php">ICAIA 2020</a></li>
     <li><a href="#contact">Contact Us</a></li>
   </ul>
 </div>
